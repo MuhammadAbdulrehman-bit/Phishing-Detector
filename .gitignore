@@ -1,0 +1,20 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+phishing_env/
+env/
+venv/
+data/
+tokenized_cache/
+# Large Model Weights (Usually too big for GitHub)
+*.pth
+
+# Private Gmail/API files
+token.pkl
+credentials.json
+secret.key
+
+# OS specific files
+.DS_Store
